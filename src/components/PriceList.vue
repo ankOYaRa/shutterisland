@@ -5,19 +5,19 @@
       <div class="price-card">
         <div class="price-title">
           <span class="type">LANDSCAPE PHOTOGRAPHY</span>
-          <span class="price">IDR 500.000</span>
+          <span class="price">IDR 400.000</span>
         </div>
         <p>
-          Is there a better place to have a personal portrait photoshoot than on Bali? We make it happen. This includes...
+          For land photos, we will provide the best quality. We will send all your photos.
         </p>
       </div>
       <div class="price-card">
         <div class="price-title">
           <span class="type">LANDSCAPE VIDEOGRAPHY</span>
-          <span class="price">IDR 500.000</span>
+          <span class="price">IDR 700.000</span>
         </div>
         <p>
-          Is there a better place to have a personal portrait photoshoot than on Bali? We make it happen. This includes...
+          We will send all land videos with the best quality that we have and if there are special video requests such as slow motion and so on, you can communicate with us.
         </p>
       </div>
     </div>

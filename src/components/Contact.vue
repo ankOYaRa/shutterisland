@@ -55,6 +55,20 @@ p {
   cursor: pointer;
 }
 
+@media (max-width: 768px) {
+  .social-links img {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 600px) {
+  .social-links img {
+    width: 70px;
+    height: 70px;
+  }
+}
+
 .social-links a:hover img {
   transform: scale(1.15);
 }
